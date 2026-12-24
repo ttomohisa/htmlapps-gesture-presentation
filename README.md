@@ -27,6 +27,8 @@ Captured from the public demo (v1.3.3) with no document selected, camera control
 
 ## 使い方
 
+右上の **EN** ／ **JA** で表示言語を切り替えます。隣の **?** で使い方と注意事項を開き、Escで閉じられます。
+
 1. `dist/index.html` を開きます。カメラ操作まで使う場合は GitHub Pages（HTTPS）または `start-local.bat` の localhost を推奨します。
 2. PDF、または複数の画像を選択します。
 3. 通常のページ送りは画面のボタン・左右キー・タッチスワイプで行えます。
