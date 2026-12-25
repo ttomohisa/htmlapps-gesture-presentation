@@ -1,0 +1,76 @@
+{
+  "license": "MIT License",
+  "licenseHeading": "MIT License",
+  "copyright": "Copyright (c) 2026 ttomohisa",
+  "repository": "",
+  "includeNotices": true,
+  "bundled": [
+    {
+      "name": "jp.keijiro.mediapipe.blazepalm 2.1.1",
+      "file": "licenses/bundled/jp.keijiro.mediapipe.blazepalm-LICENSE.txt",
+      "sha256": "283ea6cc2997a1a70da0049e09adf9317bb60ca1b51279b65196b83a69e1996b"
+    },
+    {
+      "name": "jsQR 1.4.0 (Apache-2.0)",
+      "file": "licenses/bundled/jsqr-LICENSE.txt",
+      "sha256": "6dc0e068dcf3a5bc8e054205b85b7720e1d49265bbc64bf515d2cf79197df69a"
+    },
+    {
+      "name": "onnxruntime-web 1.27.0 · LICENSE",
+      "file": "licenses/bundled/onnxruntime-1.27.0-LICENSE",
+      "sha256": "e9861036987ef519430f50a43532184b9fa0889cb6b3a0102acf7651181e8575"
+    },
+    {
+      "name": "onnxruntime-web 1.27.0 · ThirdPartyNotices.txt",
+      "file": "licenses/bundled/onnxruntime-1.27.0-ThirdPartyNotices.txt",
+      "sha256": "c4fcfa1b48ff5d5b8b269a7d016e491c029d737f362e4d402947cf2514008e5d"
+    },
+    {
+      "name": "pdfjs-dist 3.11.174",
+      "file": "licenses/bundled/pdfjs-dist-LICENSE.txt",
+      "sha256": "4bf96504d6e83ce5c6fc7167f1795d9ceaa68e70ab86bc5d08ab93184262bbbe"
+    },
+    {
+      "name": "qrcode-generator 2.0.4 (MIT)",
+      "file": "licenses/bundled/qrcode-generator-MIT.txt",
+      "sha256": "5c851cc51ed6ff53e4b3b0cbaf99c8c14aac934b8b59e5d5d212fc2efc78c9fe"
+    }
+  ],
+  "sources": [
+    {
+      "component": "jp.keijiro.mediapipe.blazepalm 2.1.1",
+      "sha256": "9878f6ec4fd84e90c276e90986dfc174387f91a843dc442992ace47cd8a8ce27"
+    },
+    {
+      "component": "jsqr 1.4.0",
+      "sha256": "b5299b37917a1fe7a8cab9dd5cc6b8accf82663add80abe5bf7761a921cc6602"
+    },
+    {
+      "component": "onnxruntime-web 1.27.0",
+      "sha256": "b59c9819434a7519f334f77e8d4bf22b69808d531a57724cabc4bb2c0704c835"
+    },
+    {
+      "component": "onnxruntime-web 1.27.0 · LICENSE",
+      "url": "https://raw.githubusercontent.com/microsoft/onnxruntime/v1.27.0/LICENSE",
+      "sha256": "2f07c72751aed99790b8a4869cf2311df85a860b22ded05fa22803587a48922c"
+    },
+    {
+      "component": "onnxruntime-web 1.27.0 · ThirdPartyNotices.txt",
+      "url": "https://raw.githubusercontent.com/microsoft/onnxruntime/v1.27.0/ThirdPartyNotices.txt",
+      "sha256": "0e07b95f3a8d6230037707c5c4a2b554d12c4cb67369669ac255635528ffcee2"
+    },
+    {
+      "component": "pdfjs-dist 3.11.174",
+      "sha256": "11402926f38e7d5c71e63f4c3fdcfcb9172afd5bd202900994cecfa8ee7a98c4"
+    },
+    {
+      "component": "qrcode-generator 2.0.4",
+      "sha256": "02e2e18a99a90b02dad940851f59b7c3c5fd1ab79cbdece8595cb06328878159"
+    },
+    {
+      "component": "qrcode-generator 2.0.4 (MIT)",
+      "url": "https://raw.githubusercontent.com/kazuhikoarase/qrcode-generator/master/LICENSE",
+      "sha256": "3a850fa5f08101db6f40676c2786e10bd2cd5fff7b12ffdf1e0c434d4e49d90c"
+    }
+  ]
+}

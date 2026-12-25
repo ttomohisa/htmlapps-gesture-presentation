@@ -143,3 +143,7 @@ MIT License
 Pair by showing the PC offer QR, scanning it on the phone, then scanning the phone answer QR back on the PC. This directly negotiates a WebRTC DataChannel with no signaling server, STUN, or TURN. When the Answer payload is long, it is automatically split into multiple coarse QR parts (typically 2–4). The PC can collect them in any order, ignores duplicates, verifies a whole-payload checksum, and joins them automatically. This keeps each QR easier to read with lower-quality PC webcams. After pairing, the phone can control Previous / Next, gesture lock, black / white screen, and the timer while receiving page and state updates from the PC.
 
 When served over HTTP(S) on a phone-reachable host (not `localhost`), the first QR opens the same HTML directly in phone Remote mode. With `file://` / `localhost`, open the same HTML on the phone first and use the Remote screen's QR scanner.
+
+## バージョンとライセンス
+
+ヘルプ末尾の「アプリ情報」で版、生成日時（UTC）、ライセンス全文、ソースコードの入手先を確認できます。保存したHTMLだけで読めます。「バージョン情報をコピー」に入力内容やファイル名は含まれません。
